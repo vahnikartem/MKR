@@ -1,0 +1,14 @@
+D:\kurs\Repos\Kontr_1\Kontr_1\bin\Debug\net8.0\Kontr_1.exe
+D:\kurs\Repos\Kontr_1\Kontr_1\bin\Debug\net8.0\Kontr_1.deps.json
+D:\kurs\Repos\Kontr_1\Kontr_1\bin\Debug\net8.0\Kontr_1.runtimeconfig.json
+D:\kurs\Repos\Kontr_1\Kontr_1\bin\Debug\net8.0\Kontr_1.dll
+D:\kurs\Repos\Kontr_1\Kontr_1\bin\Debug\net8.0\Kontr_1.pdb
+D:\kurs\Repos\Kontr_1\Kontr_1\obj\Debug\net8.0\Kontr_1.GeneratedMSBuildEditorConfig.editorconfig
+D:\kurs\Repos\Kontr_1\Kontr_1\obj\Debug\net8.0\Kontr_1.AssemblyInfoInputs.cache
+D:\kurs\Repos\Kontr_1\Kontr_1\obj\Debug\net8.0\Kontr_1.AssemblyInfo.cs
+D:\kurs\Repos\Kontr_1\Kontr_1\obj\Debug\net8.0\Kontr_1.csproj.CoreCompileInputs.cache
+D:\kurs\Repos\Kontr_1\Kontr_1\obj\Debug\net8.0\Kontr_1.dll
+D:\kurs\Repos\Kontr_1\Kontr_1\obj\Debug\net8.0\refint\Kontr_1.dll
+D:\kurs\Repos\Kontr_1\Kontr_1\obj\Debug\net8.0\Kontr_1.pdb
+D:\kurs\Repos\Kontr_1\Kontr_1\obj\Debug\net8.0\Kontr_1.genruntimeconfig.cache
+D:\kurs\Repos\Kontr_1\Kontr_1\obj\Debug\net8.0\ref\Kontr_1.dll
